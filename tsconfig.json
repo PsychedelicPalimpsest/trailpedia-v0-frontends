@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@trailpedia/shared/*": ["packages/shared/src/*"],
+      "@trailpedia/mobile/*": ["packages/mobile/app/*"]
+    }
+  },
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,17 @@
+  ~/Documents/trailpedia
+    .expo              
+    .git
+    .vscode
+    node_modules       
+    packages
+   │  mobile           
+   │  shared           
+   └  web
+     │  node_modules   
+     │  next.config.js 
+     └  package.json   
+    .gitignore
+    package.json     󰄱 
+    pnpm-lock.yaml     
+    pnpm-workspace.yam 
+    tsconfig.json    󰄱 
